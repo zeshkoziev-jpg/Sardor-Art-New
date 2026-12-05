@@ -1,7 +1,7 @@
 (function(){
   'use strict';
   try{if(sessionStorage.getItem('sa_intro4'))return}catch(e){}
-  var app=document.createElement('div');app.id='sa-intro';app.innerHTML='<div class="sa-aura"></div> <canvas class="sa-fx"></canvas> <main class="sa-stage"> <div class="sa-cam"> <img class="sa-layer sa-emblem" src="/intro/logo.png" alt="Sardor Art logotipi" draggable="false"> <img class="sa-layer sa-brand" src="/intro/logo.png" alt="" draggable="false"> <div class="sa-glow sa-gb"></div><div class="sa-glow sa-go"></div> <div class="sa-sheen"></div><div class="sa-lightbar"></div> <div class="sa-ring sa-r2"></div><div class="sa-ring"></div> <div class="sa-reflect"><img src="/intro/logo.png" alt="" draggable="false"></div> </div> </main> <nav class="sa-ctrl"><button class="sa-skip" type="button">O‘tkazib yuborish</button></nav>';document.documentElement.appendChild(app);document.documentElement.style.overflow='hidden';
+  var app=document.createElement('div');app.id='sa-intro';app.innerHTML='<div class="sa-aura"></div> <canvas class="sa-fx"></canvas> <main class="sa-stage"> <div class="sa-cam"> <img class="sa-layer sa-emblem" src="./Logo.png" alt="Sardor Art logotipi" draggable="false"> <img class="sa-layer sa-brand" src="./Logo.png" alt="" draggable="false"> <div class="sa-glow sa-gb"></div><div class="sa-glow sa-go"></div> <div class="sa-sheen"></div><div class="sa-lightbar"></div> <div class="sa-ring sa-r2"></div><div class="sa-ring"></div> <div class="sa-reflect"><img src="./Logo.png" alt="" draggable="false"></div> </div> </main> <nav class="sa-ctrl"><button class="sa-skip" type="button">O‘tkazib yuborish</button></nav>';document.documentElement.appendChild(app);document.documentElement.style.overflow='hidden';
   var cv=app.querySelector('.sa-fx'),cx=cv.getContext('2d'),
       W=0,H=0,dpr=1,t0=0,P=[],lastT=0,END=8;
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -68,5 +68,5 @@
   function start(){if(began)return;began=true;P.length=0;lastT=0;app.classList.add('sa-play');t0=performance.now();raf=requestAnimationFrame(loop)}
   app.querySelector('.sa-skip').addEventListener('click',finish);
   if(reduce){finish();return}
-  var im=new Image();im.onload=im.onerror=start;im.src='/intro/logo.png';setTimeout(start,2500);
+  var im=new Image();im.onload=im.onerror=start;im.src='./Logo.png';setTimeout(start,2500);
 })();
