@@ -8,11 +8,11 @@
     var wrap = document.createElement('div');
     wrap.className = 'sa-intro';
     wrap.innerHTML =`
-      <button class="sa-intro__skip" type="button">O\'tkazib yuborish</button> +
-      <div class="sa-intro__inner"> +
-        <img class="sa-intro__logo" src="SardorArt/public/logo.png" alt="SARDOR ART"> +
-        <div class="sa-intro__title" >SARDOR ART</div> +
-        <div class="sa-intro__line"></div> +
+      <button class="sa-intro__skip" type="button">O\'tkazib yuborish</button> 
+      <div class="sa-intro__inner"> 
+        <img class="sa-intro__logo" src="SardorArt/public/intro/logo.png" alt="SARDOR ART"> 
+        <div class="sa-intro__title" >SARDOR ART</div> 
+        <div class="sa-intro__line"></div> 
       </div>;`
 
     document.body.appendChild(wrap);
