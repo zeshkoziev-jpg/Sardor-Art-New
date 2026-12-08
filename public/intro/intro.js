@@ -7,13 +7,13 @@
   function build() {
     var wrap = document.createElement('div');
     wrap.className = 'sa-intro';
-    wrap.innerHTML =
-      '<button class="sa-intro__skip" type="button">O\'tkazib yuborish</button>' +
-      '<div class="sa-intro__inner">' +
-        '<img class="sa-intro__logo" src="./logo.png" alt="SARDOR ART">' +
-        '<div class="sa-intro__title">SARDOR ART</div>' +
-        '<div class="sa-intro__line"></div>' +
-      '</div>';
+    wrap.innerHTML =`
+      <button class="sa-intro__skip" type="button">O\'tkazib yuborish</button> +
+      <div class="sa-intro__inner"> +
+        <img class="sa-intro__logo" src="SardorArt/public/logo.png" alt="SARDOR ART"> +
+        <div class="sa-intro__title" >SARDOR ART</div> +
+        <div class="sa-intro__line"></div> +
+      </div>;`
 
     document.body.appendChild(wrap);
     document.body.style.overflow = 'hidden';
