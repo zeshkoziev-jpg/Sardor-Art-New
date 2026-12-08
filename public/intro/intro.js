@@ -10,10 +10,10 @@
     wrap.innerHTML =`
       <button class="sa-intro__skip" type="button">O\'tkazib yuborish</button> 
       <div class="sa-intro__inner"> 
-        <img class="sa-intro__logo" src="public/intro/logo.jpg" alt="SARDOR ART">
+        <img class="sa-intro__logo" src="./public/intro/logo.jpg" alt="SARDOR ART">
         <div class="sa-intro__title" >SARDOR ART</div> 
         <div class="sa-intro__line"></div> 
-      </div>;`
+      </div>`;
 
     document.body.appendChild(wrap);
     document.body.style.overflow = 'hidden';
